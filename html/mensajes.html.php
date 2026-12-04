@@ -9,11 +9,10 @@
     </tr>
     <?php foreach($mensajes as $mensaje): ?>
     <tr>
-        <td><?= $mensaje['nombre_completo'] ?></td>
+        <td><?= htmlspecialchars($mensaje['nombre_completo']) ?></td>
         <td><?= $mensaje['correo'] ?></td>
         <td><?= $mensaje['asunto'] ?></td>
         <td><?= $mensaje['mensaje'] ?></td>
     </tr>
     <?php endforeach; ?>
 </table>
-

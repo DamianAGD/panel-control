@@ -244,8 +244,14 @@ if(isset($_SESSION['usuario'])) {
             <button class="btn btn-primary w-100 py-2" type="submit">
                 Sign in
             </button>
-            <p class="mt-5 mb-3 text-body-secondary">&copy; 2017–2026</p>
+            <p class="mt-5 mb-3 text-body-secondary">&copy; DamiánAG - 2017–2026</p>
         </form>
+        <?php if (isset($_SESSION['mensaje'])): ?>
+        <div class="alert alert-danger" role="alert">
+            <?= $_SESSION['mensaje'] ?>
+        </div>
+        <?php unset($_SESSION['mensaje']); ?>
+         <?php endif; ?>
     </main>
     <script
         src="../assets/dist/js/bootstrap.bundle.min.js"
