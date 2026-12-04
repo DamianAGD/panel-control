@@ -8,11 +8,12 @@
         <th>Mensaje</th>
     </tr>
     <?php foreach($mensajes as $mensaje): ?>
-    <tr>
+    <tr class="table-<?= $mensaje['visto'] ? 'success' : 'danger' ?>">
         <td><?= htmlspecialchars($mensaje['nombre_completo']) ?></td>
         <td><?= $mensaje['correo'] ?></td>
         <td><?= $mensaje['asunto'] ?></td>
-        <td><?= $mensaje['mensaje'] ?></td>
+        <td><?= htmlspecialchars($mensaje['mensaje']) ?></td>
     </tr>
     <?php endforeach; ?>
 </table>
+
